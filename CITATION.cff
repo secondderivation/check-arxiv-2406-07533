@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "Cite the reviewed paper as well as this check."
+title: "Second Derivation review of 2406.07533v2"
+version: 0.1.0-rc2
+authors:
+  - name: Second Derivation
+url: https://github.com/secondderivation/check-arxiv-2406-07533
+references:
+  - type: article
+    title: "Interpreting DESI 2024 BAO: Late-time dynamical dark energy or a local effect?"
+    authors:
+      - name: "I. D. Gialamas"
+      - name: "G. Hütsi"
+      - name: "K. Kannike"
+      - name: "A. Racioppi"
+      - name: "M. Raidal"
+      - name: "M. Vasar"
+      - name: "H. Veermäe"
+    url: https://arxiv.org/abs/2406.07533v2

@@ -1,0 +1,108 @@
+{
+ "C1": {
+  "rows": {
+   "Linear": {
+    "dchi2": 0.3,
+    "printed_dchi2": 0.3,
+    "dchi2_ok": true,
+    "dAIC": 0.3,
+    "printed_dAIC": 0.3,
+    "dAIC_ok": true
+   },
+   "Step": {
+    "dchi2": 0.0,
+    "printed_dchi2": 0.0,
+    "dchi2_ok": true,
+    "dAIC": 0.0,
+    "printed_dAIC": 0.0,
+    "dAIC_ok": true
+   },
+   "Quintessence": {
+    "dchi2": 0.4,
+    "printed_dchi2": 0.4,
+    "dchi2_ok": true,
+    "dAIC": 0.4,
+    "printed_dAIC": 0.4,
+    "dAIC_ok": true
+   },
+   "LCDM": {
+    "dchi2": 13.2,
+    "printed_dchi2": 13.2,
+    "dchi2_ok": true,
+    "dAIC": 9.2,
+    "printed_dAIC": 9.2,
+    "dAIC_ok": true
+   }
+  },
+  "chi2_reference": "Step",
+  "AIC_reference": "Step",
+  "outcome": "reproduced"
+ },
+ "C2": {
+  "rows": {
+   "Linear": {
+    "dchi2": 0.0,
+    "printed_dchi2": 0.0,
+    "dchi2_ok": true,
+    "dAIC": 3.1,
+    "printed_dAIC": 3.1,
+    "dAIC_ok": true
+   },
+   "Step": {
+    "dchi2": 0.8,
+    "printed_dchi2": 0.8,
+    "dchi2_ok": true,
+    "dAIC": 3.9,
+    "printed_dAIC": 3.9,
+    "dAIC_ok": true
+   },
+   "Quintessence": {
+    "dchi2": 0.8,
+    "printed_dchi2": 0.8,
+    "dchi2_ok": true,
+    "dAIC": 3.9,
+    "printed_dAIC": 3.9,
+    "dAIC_ok": true
+   },
+   "LCDM": {
+    "dchi2": 0.9,
+    "printed_dchi2": 0.9,
+    "dchi2_ok": true,
+    "dAIC": 0.0,
+    "printed_dAIC": 0.0,
+    "dAIC_ok": true
+   }
+  },
+  "chi2_reference": "Linear",
+  "AIC_reference": "LCDM",
+  "outcome": "reproduced"
+ },
+ "C3": {
+  "full_LCDM_minus_Linear_dchi2": 12.9,
+  "printed": 12.9,
+  "dchi2_ok": true,
+  "full_LCDM_minus_Linear_dAIC": 8.9,
+  "printed_dAIC": 8.9,
+  "dAIC_ok": true,
+  "noSN_LCDM_minus_Linear_dchi2": 0.9,
+  "noSN_LCDM_minus_Linear_dAIC": -3.1,
+  "references": {
+   "table1": [
+    "Step",
+    "Step"
+   ],
+   "table2": [
+    "Linear",
+    "LCDM"
+   ]
+  }
+ },
+ "C4": {
+  "BAO": 12,
+  "BAO_ok": true,
+  "dof": 1838,
+  "dof_ok": true,
+  "SN_sum_ok": true
+ },
+ "_script_sha256": "9ac37233092294dab080ff2740809404fe252f2cc4a822c94c3b0ec45a18b07b"
+}

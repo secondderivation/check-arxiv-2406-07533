@@ -1,0 +1,11 @@
+{
+ "_about": "Tables I and II of arXiv:2406.07533v2 (TeX table:1, table:2), transcribed by hand by Claude A on 2026-11-30, and the text values in Sect. 'Confronting DESI data'. k = number of free parameters as stated in the text (Omega_m, r_d h, plus the DE parameters); the SN magnitude offset is marginalised analytically for every model.",
+ "k": {"Linear": 4, "Step": 4, "Quintessence": 4, "LCDM": 2},
+ "table1_full_SN": {"Linear": {"chi2": 1649.7, "dchi2": 0.3, "dAIC": 0.3}, "Step": {"chi2": 1649.4, "dchi2": 0.0, "dAIC": 0.0},
+                    "Quintessence": {"chi2": 1649.8, "dchi2": 0.4, "dAIC": 0.4}, "LCDM": {"chi2": 1662.6, "dchi2": 13.2, "dAIC": 9.2}},
+ "table2_no_local_SN": {"Linear": {"chi2": 1465.5, "dchi2": 0.0, "dAIC": 3.1}, "Step": {"chi2": 1466.3, "dchi2": 0.8, "dAIC": 3.9},
+                        "Quintessence": {"chi2": 1466.3, "dchi2": 0.8, "dAIC": 3.9}, "LCDM": {"chi2": 1466.4, "dchi2": 0.9, "dAIC": 0.0}},
+ "text": {"LCDM_vs_Linear_full_dchi2": 12.9, "LCDM_vs_Linear_full_dAIC": 8.9,
+          "dof": {"N_SN": 1829, "N_BAO": 12, "N_CMB": 1, "params": 4, "stated": 1838}, "BAO_count": {"aniso_z": 5, "iso_z": 2, "stated": 12},
+          "N_SN_local": 194, "N_SN_DES": 1635}
+}

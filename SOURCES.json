@@ -1,0 +1,21 @@
+{
+  "paper": "2406.07533v2",
+  "url": "https://arxiv.org/abs/2406.07533v2",
+  "source_files": [
+    {
+      "name": "2406.07533v2-src.tar.gz",
+      "sha256": "e4d260e263d4a8278ed673e9c38c09e1ff250c02a51b1355d8b5d35f86fee5b2"
+    },
+    {
+      "name": "2406.07533v2.pdf",
+      "sha256": "628975b0228a032eb41057256d44c0b72749d2a2fe3db8f8cf79dc5178b9e6a1"
+    },
+    {
+      "name": "src-v2/main.tex",
+      "sha256": "1076cd814635ba5e9a1a811f13da2bcedd99ff3c57fdc649a920cf14d82d2bdc"
+    }
+  ],
+  "protocol_sha256": "ee78c6c0cc8c9eefd4371cf76f9409a3d750908a4bab18231bade92b857b639b",
+  "first_pass_ledger_commit": "545c4a8521e1cc92630146d31f62f69b86c56362",
+  "inputs": "The numeric transcriptions or synthetic controls are included. Original paper files are identified here by hash."
+}
